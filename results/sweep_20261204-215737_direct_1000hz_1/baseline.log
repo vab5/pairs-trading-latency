@@ -1,0 +1,1 @@
+SUMMARY client=baseline mode=baseline events=128 signals=3 filled_orders=6 events_per_second=998.116 queue_ms_p50=0.05725 queue_ms_p95=0.079708 queue_ms_p99=0.118917 event_to_completion_ms_p50=0.057334 event_to_completion_ms_p95=0.094708 event_to_completion_ms_p99=0.325542 event_to_fill_ms_p50=0.28325 event_to_fill_ms_p95=0.341667 event_to_fill_ms_p99=0.341667

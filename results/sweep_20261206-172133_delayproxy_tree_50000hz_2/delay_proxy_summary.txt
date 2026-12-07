@@ -1,0 +1,4 @@
+TOTAL baseline_exchange delay_us=0 jitter_us=0 chunks=1734 bytes=296404 lateness_us_mean=13.0767 lateness_us_p50=10.292 lateness_us_p99=50.709 lateness_us_max=73.416
+TOTAL baseline_feed delay_us=0 jitter_us=0 chunks=11500 bytes=873938 lateness_us_mean=5.7712 lateness_us_p50=0.791 lateness_us_p99=47.458 lateness_us_max=100.167
+TOTAL optimized_exchange delay_us=0 jitter_us=0 chunks=1554 bytes=300390 lateness_us_mean=13.5581 lateness_us_p50=10.75 lateness_us_p99=50.209 lateness_us_max=72.458
+TOTAL optimized_feed delay_us=0 jitter_us=0 chunks=11363 bytes=873940 lateness_us_mean=5.53896 lateness_us_p50=0.75 lateness_us_p99=40.042 lateness_us_max=90.834

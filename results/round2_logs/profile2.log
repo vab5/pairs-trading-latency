@@ -1,0 +1,17 @@
+=== F profile_allon start=1796600039
+pids baseline=16411 optimized=16412 exchange=16409
+samples done at 1796600045; clients alive: 16411 
+=== F profile_allon end=1796600064 exit=0
+COMPARISON events_baseline=1000000 events_optimized=1000000 paired_events=1000000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=2867 equivalent=true
+SUMMARY client=baseline mode=baseline rolling=baseline orders=baseline pipeline=single wait=yield metrics_mode=stream parse=baseline async=off max_inflight=1 max_inflight_seen=0 events=1000000 signals=31122 filled_orders=62244 orders_skipped=0 deferred_metrics
+SUMMARY client=optimized mode=optimized rolling=optimized orders=optimized pipeline=single wait=yield metrics_mode=buffered parse=optimized async=on max_inflight=1 max_inflight_seen=1 events=1000000 signals=31122 filled_orders=56510 orders_skipped=2867 deferre
+/dev/disk3s5   460Gi   411Gi   5.8Gi    99%    4.3M   61M    7%   /System/Volumes/Data
+=== F profile_allon_disruptor_spin start=1796600064
+pids baseline=16751 optimized=16753 exchange=16749
+samples done at 1796600071; clients alive: 16751 
+=== F profile_allon_disruptor_spin end=1796600090 exit=0
+COMPARISON events_baseline=1000000 events_optimized=1000000 paired_events=1000000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=4780 equivalent=true
+SUMMARY client=baseline mode=baseline rolling=baseline orders=baseline pipeline=single wait=yield metrics_mode=stream parse=baseline async=off max_inflight=1 max_inflight_seen=0 events=1000000 signals=31122 filled_orders=62244 orders_skipped=0 deferred_metrics
+SUMMARY client=optimized mode=optimized rolling=optimized orders=optimized pipeline=disruptor wait=spin metrics_mode=buffered parse=optimized async=on max_inflight=1 max_inflight_seen=1 events=1000000 signals=31122 filled_orders=52684 orders_skipped=4780 defer
+/dev/disk3s5   460Gi   412Gi   5.5Gi    99%    4.3M   58M    7%   /System/Volumes/Data
+=== PART F DONE

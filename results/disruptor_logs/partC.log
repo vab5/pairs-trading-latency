@@ -1,0 +1,22 @@
+=== C profile_run start=1796596787
+pids baseline=81957 optimized=81958 exchange=81955 feed=81956
+samples done at 1796596793; clients alive: 81957 81958 
+=== C profile_run end=1796596813 exit=0
+COMPARISON events_baseline=1000000 events_optimized=1000000 paired_events=1000000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+SUMMARY client=baseline mode=baseline rolling=baseline orders=baseline pipeline=single wait=yield events=1000000 signals=31122 filled_orders=62244 events_per_second=65572.3 queue_ms_p50=518.162 queue_
+SUMMARY client=optimized mode=optimized rolling=optimized orders=optimized pipeline=single wait=yield events=1000000 signals=31122 filled_orders=62244 events_per_second=67629.1 queue_ms_p50=2.513 queu
+=== C baseline_original start=1796596813
+pids baseline=82383 optimized=82384 exchange=82381 feed=82382
+samples done at 1796596819; clients alive: 82383 82384 
+=== C baseline_original end=1796596840 exit=0
+COMPARISON events_baseline=1000000 events_optimized=1000000 paired_events=1000000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+SUMMARY client=baseline mode=baseline rolling=baseline orders=baseline pipeline=single wait=yield events=1000000 signals=31122 filled_orders=62244 events_per_second=60548.1 queue_ms_p50=505.55 queue_m
+SUMMARY client=optimized mode=optimized rolling=baseline orders=baseline pipeline=single wait=yield events=1000000 signals=31122 filled_orders=62244 events_per_second=60493.7 queue_ms_p50=520.653 queu
+=== C profile_disruptor_spin start=1796596840
+pids baseline=82794 optimized=82796 exchange=82792 feed=82793
+samples done at 1796596846; clients alive: 82794 82796 
+=== C profile_disruptor_spin end=1796596864 exit=0
+COMPARISON events_baseline=1000000 events_optimized=1000000 paired_events=1000000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+SUMMARY client=baseline mode=baseline rolling=baseline orders=baseline pipeline=single wait=yield events=1000000 signals=31122 filled_orders=62244 events_per_second=67057.3 queue_ms_p50=498.82 queue_m
+SUMMARY client=optimized mode=optimized rolling=optimized orders=optimized pipeline=disruptor wait=spin events=1000000 signals=31122 filled_orders=62244 events_per_second=69093.7 queue_ms_p50=0.020875
+=== PART C DONE

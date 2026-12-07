@@ -1,0 +1,5 @@
+measure,nagle_on_median_us,min,max,nagle_off_median_us,min,max
+"Exchange round trip p50 (load generator, 1 order in flight)",44.792,42.417,45.125,40.459,38.667,40.625
+Exchange round trip p99 (load generator),72.417,71.333,75.25,57.708,48.958,60.75
+"Event-to-fill p50, baseline client (50 kHz feed)",129.583,124.792,131.917,111.666,108.916,114.75
+"Event-to-fill p50, optimized client (50 kHz feed)",102.83399999999999,102.66699999999999,103.83399999999999,91.917,88.25,94.25

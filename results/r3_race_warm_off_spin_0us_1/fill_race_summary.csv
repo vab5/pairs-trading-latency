@@ -1,0 +1,2 @@
+run_id,trials,baseline_full_pair,optimized_full_pair,baseline_one_leg,optimized_one_leg,split_pair_trials,no_fill_trials,baseline_only_full_wins,optimized_only_full_wins
+r3_race_warm_off_spin_0us_1,5904,625,4562,717,717,717,0,625,4562

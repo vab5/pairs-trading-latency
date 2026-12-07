@@ -1,0 +1,31 @@
+{
+  "api_url": "http://127.0.0.1:8474",
+  "delay_ms_each_direction": 2,
+  "jitter_ms": 1,
+  "proxies": [
+    {
+      "name": "peng_feed_baseline",
+      "listen": "127.0.0.1:7411",
+      "upstream": "127.0.0.1:7410",
+      "enabled": true
+    },
+    {
+      "name": "peng_feed_optimized",
+      "listen": "127.0.0.1:7412",
+      "upstream": "127.0.0.1:7410",
+      "enabled": true
+    },
+    {
+      "name": "peng_exchange_baseline",
+      "listen": "127.0.0.1:7421",
+      "upstream": "127.0.0.1:7420",
+      "enabled": true
+    },
+    {
+      "name": "peng_exchange_optimized",
+      "listen": "127.0.0.1:7422",
+      "upstream": "127.0.0.1:7420",
+      "enabled": true
+    }
+  ]
+}

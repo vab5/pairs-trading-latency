@@ -1,0 +1,5 @@
+elapsed_s,process,pid,cpu_percent,rss_kb
+0.000098,exchange,96884,0.0,1296
+0.000098,feed,96885,0.0,3488
+0.000098,baseline,96886,2.9,1424
+0.000098,optimized,96887,2.1,1536

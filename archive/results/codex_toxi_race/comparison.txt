@@ -1,0 +1,1 @@
+COMPARISON events_baseline=32 events_optimized=32 paired_events=32 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=6.30000007718e-08 fill_quantity_mismatches=28 equivalent=true

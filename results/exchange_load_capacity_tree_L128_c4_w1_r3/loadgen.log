@@ -1,0 +1,1 @@
+SUMMARY label=exchange_load_capacity_tree_L128_c4_w1_r3 connections=4 window=1 offered_rate=0 symbol=ALPHA levels_sweep=1 qty=1 reset_every=0 measured_orders=192000 orders_per_second=54161.4 rtt_us_p50=52.125 rtt_us_p95=76.25 rtt_us_p99=92.167 rtt_us_max=223.833 exchange_match_us_p50=0.209 exchange_match_us_p99=6.042 fills=200000 filled_qty=192000 errors=0

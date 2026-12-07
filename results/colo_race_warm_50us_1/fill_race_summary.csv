@@ -1,0 +1,2 @@
+run_id,trials,baseline_full_pair,optimized_full_pair,baseline_one_leg,optimized_one_leg,split_pair_trials,no_fill_trials,baseline_only_full_wins,optimized_only_full_wins
+colo_race_warm_50us_1,5904,478,3330,2096,2096,2096,0,478,3330

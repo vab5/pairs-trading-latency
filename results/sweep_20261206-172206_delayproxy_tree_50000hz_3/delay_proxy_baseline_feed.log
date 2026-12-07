@@ -1,0 +1,3 @@
+baseline_feed listening on 7411 -> 127.0.0.1:7410 delay_us=0 jitter_us=0
+CONNECTION baseline_feed id=0 delay_us=0 jitter_us=0 chunks=11296 bytes=873938 lateness_us_mean=5.92285 lateness_us_p50=0.75 lateness_us_p99=41.916 lateness_us_max=104.834
+TOTAL baseline_feed delay_us=0 jitter_us=0 chunks=11296 bytes=873938 lateness_us_mean=5.92285 lateness_us_p50=0.75 lateness_us_p99=41.916 lateness_us_max=104.834

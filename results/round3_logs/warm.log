@@ -1,0 +1,33 @@
+=== DF avail_gb=5
+=== A rolling=baseline 1796601792
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-180312_summary.csv
+=== A rolling=array 1796601797
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-180317_summary.csv
+=== A rolling=unrolled 1796601801
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-180321_summary.csv
+=== A rolling=optimized 1796601805
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-180325_summary.csv
+=== DF avail_gb=5
+=== B warm=off idle=block 1796601809
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-180330_summary.csv
+=== B warm=off idle=spin 1796601815
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-180335_summary.csv
+=== B warm=on idle=block 1796601820
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-180340_summary.csv
+=== B warm=on idle=spin 1796601825
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-180345_summary.csv
+=== DF avail_gb=5
+=== C r3_race_warm_off_block_0us_1 1796601830
+=== C r3_race_warm_off_block_0us_2 1796601833
+=== C r3_race_warm_off_block_0us_3 1796601836
+=== C r3_race_warm_off_spin_0us_1 1796601838
+=== C r3_race_warm_off_spin_0us_2 1796601841
+=== C r3_race_warm_off_spin_0us_3 1796601844
+=== C r3_race_warm_on_block_0us_1 1796601847
+=== C r3_race_warm_on_block_0us_2 1796601849
+=== C r3_race_warm_on_block_0us_3 1796601852
+=== C r3_race_warm_on_spin_0us_1 1796601855
+=== C r3_race_warm_on_spin_0us_2 1796601858
+=== C r3_race_warm_on_spin_0us_3 1796601861
+=== DF avail_gb=5
+=== WARM DONE 1796601863

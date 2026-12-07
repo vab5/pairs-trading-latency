@@ -1,0 +1,1 @@
+SUMMARY client=optimized mode=optimized events=128 signals=3 filled_orders=6 events_per_second=8626.01 queue_ms_p50=7.17954 queue_ms_p95=16.7402 queue_ms_p99=16.742 event_to_completion_ms_p50=7.17962 event_to_completion_ms_p95=16.7403 event_to_completion_ms_p99=16.7421 event_to_fill_ms_p50=11.9165 event_to_fill_ms_p95=16.6886 event_to_fill_ms_p99=16.6886

@@ -1,0 +1,20 @@
+# Build output and local logs
+/build/
+/logs/
+__pycache__/
+*.pyc
+
+# OS / editor junk
+.DS_Store
+~$*
+.claude/
+
+# Raw per-run tick dumps are too big for GitHub (about 4 GB in total,
+# some single files over 100 MB). Logs, summaries, configs, resources.csv
+# and every other result file are committed. A few small raw dumps
+# (under 1 MB) were force-added with `git add -f`.
+/results/**/baseline.csv
+/results/**/optimized.csv
+/archive/**/baseline.csv
+/archive/**/optimized.csv
+*.csv.gz

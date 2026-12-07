@@ -1,0 +1,2 @@
+run_id,trials,baseline_full_pair,optimized_full_pair,baseline_one_leg,optimized_one_leg,split_pair_trials,no_fill_trials,baseline_only_full_wins,optimized_only_full_wins
+race,5904,222,5405,277,277,277,0,222,5405

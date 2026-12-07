@@ -1,0 +1,3 @@
+optimized_feed listening on 7412 -> 127.0.0.1:7410 delay_us=100 jitter_us=0
+CONNECTION optimized_feed id=0 delay_us=100 jitter_us=0 chunks=10776 bytes=873940 lateness_us_mean=114.891 lateness_us_p50=36.084 lateness_us_p99=673.584 lateness_us_max=805.167
+TOTAL optimized_feed delay_us=100 jitter_us=0 chunks=10776 bytes=873940 lateness_us_mean=114.891 lateness_us_p50=36.084 lateness_us_p99=673.584 lateness_us_max=805.167

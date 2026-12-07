@@ -1,0 +1,11 @@
+experiment,condition,runs,share_median_pct,min,max
+"no warm-up, window 16, 500 trials",single yield,8,79.49793770445172,72.02572347266882,83.47826086956522
+"no warm-up, window 16, 500 trials",Disruptor yield,8,40.65670455934482,31.048387096774192,42.394822006472495
+"no warm-up, window 16, 500 trials",Disruptor spin,8,62.3682071389294,56.0,66.2379421221865
+"warm-up excluded, window 4096","opts 1+2 + TCP_NODELAY (earlier runs, coupled feed) @ 0 us",3,87.1947044053869,85.93639575971731,87.53514526710403
+"warm-up excluded, window 4096","opts 1+2 + TCP_NODELAY (earlier runs, coupled feed) @ 10 us",3,88.7233554893422,88.28911253430924,89.30642542333565
+"warm-up excluded, window 4096","opts 1+2 + TCP_NODELAY (earlier runs, coupled feed) @ 50 us",3,87.45416448402305,87.44747899159664,87.7370417193426
+"warm-up excluded, window 4096","opts 1+2 + TCP_NODELAY, decoupled feed @ 0 us",3,78.95883249836636,77.41016652059596,79.75406236275802
+"warm-up excluded, window 4096","opts 1+2 + TCP_NODELAY, decoupled feed @ 50 us",3,87.4528539099824,86.67992047713717,88.17365269461078
+"warm-up excluded, window 4096",+ opt 6 + opt 7 (all on) @ 0 us,3,83.41121495327103,83.13929313929314,83.9924670433145
+"warm-up excluded, window 4096",+ opt 6 + opt 7 (all on) @ 50 us,3,90.23222408427101,89.93063860320497,91.11747851002865

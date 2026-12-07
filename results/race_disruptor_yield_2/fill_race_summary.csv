@@ -1,0 +1,2 @@
+run_id,trials,baseline_full_pair,optimized_full_pair,baseline_one_leg,optimized_one_leg,split_pair_trials,no_fill_trials,baseline_only_full_wins,optimized_only_full_wins
+race_disruptor_yield_2,500,193,90,217,217,217,0,193,90

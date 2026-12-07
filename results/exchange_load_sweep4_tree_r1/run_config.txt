@@ -1,0 +1,15 @@
+book=tree
+levels=128
+depth=1
+connections=1
+window=32
+rate=0
+orders_per_connection=50000
+warmup_per_connection=2000
+symbol=ALPHA
+levels_sweep=128
+qty=4
+reset_every=64
+reset_depth=1
+tcp_nodelay=1
+port=7520

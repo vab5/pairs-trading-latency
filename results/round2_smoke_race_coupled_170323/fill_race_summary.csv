@@ -1,0 +1,2 @@
+run_id,trials,baseline_full_pair,optimized_full_pair,baseline_one_leg,optimized_one_leg,split_pair_trials,no_fill_trials,baseline_only_full_wins,optimized_only_full_wins
+round2_smoke_race_coupled_170323,1000,112,357,531,531,531,0,112,357

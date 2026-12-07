@@ -1,0 +1,1 @@
+SUMMARY label=exchange_load_capacity_bounded_L128_c1_w32_r2 connections=1 window=32 offered_rate=0 symbol=ALPHA levels_sweep=1 qty=1 reset_every=0 measured_orders=48000 orders_per_second=75692.6 rtt_us_p50=438.5 rtt_us_p95=501.334 rtt_us_p99=511.292 rtt_us_max=574.042 exchange_match_us_p50=0.167 exchange_match_us_p99=0.292 fills=50000 filled_qty=48000 errors=0

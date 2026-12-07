@@ -1,0 +1,14 @@
+network_mode=direct
+book=bounded
+fill_race=1
+fill_race_after_warmup=1
+race_signal=SELL_ALPHA_BUY_BETA
+events=10000
+rate_hz=0
+delay_ms=0
+jitter_ms=0
+depth=1
+levels=1
+window=4096
+entry_z=2.5
+quantity=1

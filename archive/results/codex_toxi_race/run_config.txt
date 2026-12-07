@@ -1,0 +1,13 @@
+network_mode=toxiproxy
+book=bounded
+fill_race=1
+race_signal=BUY_ALPHA_SELL_BETA
+events=32
+rate_hz=0
+delay_ms=2
+jitter_ms=1
+depth=1
+levels=1
+window=16
+entry_z=2.5
+quantity=1

@@ -1,0 +1,3 @@
+optimized_exchange listening on 7422 -> 127.0.0.1:7420 delay_us=1000 jitter_us=0
+CONNECTION optimized_exchange id=0 delay_us=1000 jitter_us=0 chunks=105 bytes=19286 lateness_us_mean=87.5928 lateness_us_p50=68.042 lateness_us_p99=223.833 lateness_us_max=234.541
+TOTAL optimized_exchange delay_us=1000 jitter_us=0 chunks=105 bytes=19286 lateness_us_mean=87.5928 lateness_us_p50=68.042 lateness_us_p99=223.833 lateness_us_max=234.541

@@ -1,0 +1,58 @@
+=== DF avail_gb=3.13 1796598331
+=== L R0_none 1796598331
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170531_summary.csv
+=== L R1_rolling 1796598336
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170536_summary.csv
+=== L R2_orders 1796598342
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170542_summary.csv
+=== L R3_nodelay 1796598348
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170548_summary.csv
+=== L R4_opt6 1796598353
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170553_summary.csv
+=== L R5_opt7 1796598359
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170559_summary.csv
+=== DF avail_gb=2.95 1796598365
+=== C PREV delay_us=0 1796598365
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170605_summary.csv
+=== C ALL delay_us=0 1796598370
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170610_summary.csv
+=== C PREV delay_us=10 1796598375
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170615_summary.csv
+=== C ALL delay_us=10 1796598381
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170621_summary.csv
+=== C PREV delay_us=25 1796598386
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170626_summary.csv
+=== C ALL delay_us=25 1796598391
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170631_summary.csv
+=== C PREV delay_us=50 1796598396
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170637_summary.csv
+=== C ALL delay_us=50 1796598402
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170642_summary.csv
+=== C PREV delay_us=100 1796598408
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170648_summary.csv
+=== C ALL delay_us=100 1796598413
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170653_summary.csv
+=== DF avail_gb=2.65 1796598419
+=== M PREV delay_us=1000 1796598419
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170659_summary.csv
+=== M ALL delay_us=1000 1796598426
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170706_summary.csv
+=== DF avail_gb=2.62 1796598432
+=== D ALL_disruptor_spin delay_us=0 1796598432
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170712_summary.csv
+=== D ALL_disruptor_spin delay_us=100 1796598438
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170718_summary.csv
+=== DF avail_gb=2.56 1796598443
+=== R PREV delay_us=0 n=1 1796598443
+=== R PREV delay_us=0 n=2 1796598446
+=== R PREV delay_us=0 n=3 1796598449
+=== R PREV delay_us=50 n=1 1796598452
+=== R PREV delay_us=50 n=2 1796598456
+=== R PREV delay_us=50 n=3 1796598459
+=== R ALL delay_us=0 n=1 1796598463
+=== R ALL delay_us=0 n=2 1796598466
+=== R ALL delay_us=0 n=3 1796598469
+=== R ALL delay_us=50 n=1 1796598471
+=== R ALL delay_us=50 n=2 1796598475
+=== R ALL delay_us=50 n=3 1796598479
+=== STEP4 DONE 1796598483

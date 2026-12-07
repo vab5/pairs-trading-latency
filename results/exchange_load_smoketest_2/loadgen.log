@@ -1,0 +1,1 @@
+SUMMARY label=exchange_load_smoketest_2 connections=2 window=32 offered_rate=0 symbol=ALPHA levels_sweep=1 qty=1 reset_every=0 measured_orders=9000 orders_per_second=103245 rtt_us_p50=596.458 rtt_us_p95=702.333 rtt_us_p99=778.708 rtt_us_max=927.5 exchange_match_us_p50=0.209 exchange_match_us_p99=1.625 fills=10000 filled_qty=9000 errors=0

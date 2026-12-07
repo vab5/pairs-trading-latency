@@ -1,0 +1,35 @@
+series,measure,delay_us,median,min,max
+baseline client,50 kHz completion p50 us,0,475.375,392.45799999999997,2058.834
+baseline client,50 kHz completion p50 us,10,1237.8329999999999,1012.208,11962.166
+baseline client,50 kHz completion p50 us,25,14070.625,4158.125,14987.458
+baseline client,50 kHz completion p50 us,50,27180.792,15112.542,27635.458
+baseline client,50 kHz completion p50 us,100,42119.459,40754.334,45365.958
+baseline client,50 kHz completion p99 ms,0,3.415292,2.062083,5.940709
+baseline client,50 kHz completion p99 ms,10,6.508583,3.65325,15.992209
+baseline client,50 kHz completion p99 ms,25,20.276417,12.085542,33.49575
+baseline client,50 kHz completion p99 ms,50,49.060833,37.20275,66.618458
+baseline client,50 kHz completion p99 ms,100,84.006792,78.699458,86.82575
+optimized: opts 1+2 + NODELAY,50 kHz completion p50 us,0,126.25,123.25,132.083
+optimized: opts 1+2 + NODELAY,50 kHz completion p50 us,10,141.792,129.792,144.584
+optimized: opts 1+2 + NODELAY,50 kHz completion p50 us,25,163.125,163.084,200.792
+optimized: opts 1+2 + NODELAY,50 kHz completion p50 us,50,245.667,231.875,335.875
+optimized: opts 1+2 + NODELAY,50 kHz completion p50 us,100,556.5,533.75,650.334
+optimized: opts 1+2 + NODELAY,50 kHz completion p99 ms,0,2.038208,1.003417,3.418125
+optimized: opts 1+2 + NODELAY,50 kHz completion p99 ms,10,2.309625,1.019208,3.487292
+optimized: opts 1+2 + NODELAY,50 kHz completion p99 ms,25,4.062459,2.945334,4.228625
+optimized: opts 1+2 + NODELAY,50 kHz completion p99 ms,50,4.656459,3.235042,9.0505
+optimized: opts 1+2 + NODELAY,50 kHz completion p99 ms,100,3.12625,2.203792,10.740416
+optimized: + opt 6 + opt 7 (async),50 kHz completion p50 us,0,87.375,83.583,87.5
+optimized: + opt 6 + opt 7 (async),50 kHz completion p50 us,10,97.834,94.875,98.5
+optimized: + opt 6 + opt 7 (async),50 kHz completion p50 us,25,112.084,111.042,114.79100000000001
+optimized: + opt 6 + opt 7 (async),50 kHz completion p50 us,50,135.708,133.333,136.125
+optimized: + opt 6 + opt 7 (async),50 kHz completion p50 us,100,186.79100000000003,183.666,187.75
+optimized: + opt 6 + opt 7 (async),50 kHz completion p99 ms,0,3.602708,3.426917,5.955
+optimized: + opt 6 + opt 7 (async),50 kHz completion p99 ms,10,3.181709,2.931709,7.135916
+optimized: + opt 6 + opt 7 (async),50 kHz completion p99 ms,25,4.839792,4.385625,5.643417
+optimized: + opt 6 + opt 7 (async),50 kHz completion p99 ms,50,6.021583,4.586,6.351917
+optimized: + opt 6 + opt 7 (async),50 kHz completion p99 ms,100,5.653208,2.625041,6.331834
+all on + disruptor spin,50 kHz completion p50 us,0,95.458,93.167,102.04100000000001
+all on + disruptor spin,50 kHz completion p99 ms,0,0.556542,0.403791,3.953375
+all on + disruptor spin,50 kHz completion p50 us,100,191.625,189.333,194.333
+all on + disruptor spin,50 kHz completion p99 ms,100,0.921667,0.870583,1.046917

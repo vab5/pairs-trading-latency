@@ -1,0 +1,1 @@
+SUMMARY label=exchange_load_capacity_array_L2_c2_w1_r3 connections=2 window=1 offered_rate=0 symbol=ALPHA levels_sweep=1 qty=1 reset_every=0 measured_orders=96000 orders_per_second=40437.1 rtt_us_p50=43.208 rtt_us_p95=57.375 rtt_us_p99=67.042 rtt_us_max=321.25 exchange_match_us_p50=0.166 exchange_match_us_p99=0.833 fills=100000 filled_qty=96000 errors=0

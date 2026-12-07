@@ -1,0 +1,1 @@
+SUMMARY label=exchange_load_latency_array_rate0_r1 connections=1 window=32 offered_rate=0 symbol=ALPHA levels_sweep=1 qty=1 reset_every=0 measured_orders=198000 orders_per_second=78763.8 rtt_us_p50=421.209 rtt_us_p95=488.833 rtt_us_p99=499.25 rtt_us_max=587.167 exchange_match_us_p50=0.083 exchange_match_us_p99=0.166 fills=200000 filled_qty=198000 errors=0

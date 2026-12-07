@@ -1,0 +1,5 @@
+feed listening on port 7410, waiting for 2 strategy client(s)
+registered strategy client baseline
+registered strategy client optimized
+send mode coupled
+feed sent 20000 events in 0.180475 s (110819 events/s)

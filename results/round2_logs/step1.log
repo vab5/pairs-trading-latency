@@ -1,0 +1,111 @@
+=== S1 rolling=baseline orders=baseline nodelay=0 feed=coupled 1796598239
+Run sweep_20261206-170359_direct_tree_0hz_1: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170359_direct_tree_0hz_1
+Run sweep_20261206-170359_direct_tree_0hz_2: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170359_direct_tree_0hz_2
+Run sweep_20261206-170359_direct_tree_0hz_3: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170359_direct_tree_0hz_3
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170359_summary.csv
+=== S1 rolling=baseline orders=baseline nodelay=0 feed=decoupled 1796598242
+Run sweep_20261206-170402_direct_tree_0hz_1: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170402_direct_tree_0hz_1
+Run sweep_20261206-170402_direct_tree_0hz_2: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170402_direct_tree_0hz_2
+Run sweep_20261206-170402_direct_tree_0hz_3: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170402_direct_tree_0hz_3
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170402_summary.csv
+=== S1 rolling=baseline orders=optimized nodelay=0 feed=coupled 1796598246
+Run sweep_20261206-170406_direct_tree_0hz_1: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170406_direct_tree_0hz_1
+Run sweep_20261206-170406_direct_tree_0hz_2: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170406_direct_tree_0hz_2
+Run sweep_20261206-170406_direct_tree_0hz_3: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170406_direct_tree_0hz_3
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170406_summary.csv
+=== S1 rolling=baseline orders=optimized nodelay=0 feed=decoupled 1796598249
+Run sweep_20261206-170409_direct_tree_0hz_1: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170409_direct_tree_0hz_1
+Run sweep_20261206-170409_direct_tree_0hz_2: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170409_direct_tree_0hz_2
+Run sweep_20261206-170409_direct_tree_0hz_3: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170409_direct_tree_0hz_3
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170409_summary.csv
+=== S1 rolling=optimized orders=baseline nodelay=0 feed=coupled 1796598252
+Run sweep_20261206-170412_direct_tree_0hz_1: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170412_direct_tree_0hz_1
+Run sweep_20261206-170412_direct_tree_0hz_2: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170412_direct_tree_0hz_2
+Run sweep_20261206-170412_direct_tree_0hz_3: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170412_direct_tree_0hz_3
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170412_summary.csv
+=== S1 rolling=optimized orders=baseline nodelay=0 feed=decoupled 1796598255
+Run sweep_20261206-170415_direct_tree_0hz_1: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170415_direct_tree_0hz_1
+Run sweep_20261206-170415_direct_tree_0hz_2: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170415_direct_tree_0hz_2
+Run sweep_20261206-170415_direct_tree_0hz_3: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170415_direct_tree_0hz_3
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170415_summary.csv
+=== S1 rolling=optimized orders=optimized nodelay=0 feed=coupled 1796598258
+Run sweep_20261206-170418_direct_tree_0hz_1: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170418_direct_tree_0hz_1
+Run sweep_20261206-170418_direct_tree_0hz_2: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170418_direct_tree_0hz_2
+Run sweep_20261206-170418_direct_tree_0hz_3: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170418_direct_tree_0hz_3
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170418_summary.csv
+=== S1 rolling=optimized orders=optimized nodelay=0 feed=decoupled 1796598262
+Run sweep_20261206-170422_direct_tree_0hz_1: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170422_direct_tree_0hz_1
+Run sweep_20261206-170422_direct_tree_0hz_2: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170422_direct_tree_0hz_2
+Run sweep_20261206-170422_direct_tree_0hz_3: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170422_direct_tree_0hz_3
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170422_summary.csv
+=== S1 rolling=optimized orders=optimized nodelay=1 feed=coupled 1796598265
+Run sweep_20261206-170425_direct_tree_0hz_1: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170425_direct_tree_0hz_1
+Run sweep_20261206-170425_direct_tree_0hz_2: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170425_direct_tree_0hz_2
+Run sweep_20261206-170425_direct_tree_0hz_3: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170425_direct_tree_0hz_3
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170425_summary.csv
+=== S1 rolling=optimized orders=optimized nodelay=1 feed=decoupled 1796598268
+Run sweep_20261206-170428_direct_tree_0hz_1: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170428_direct_tree_0hz_1
+Run sweep_20261206-170428_direct_tree_0hz_2: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170428_direct_tree_0hz_2
+Run sweep_20261206-170428_direct_tree_0hz_3: events=20000 rate_hz=0 network=direct book=tree delay_ms=0 delay_us=0
+COMPARISON events_baseline=20000 events_optimized=20000 paired_events=20000 signal_mismatches=0 zscore_mismatches=0 max_abs_zscore_error=0 fill_quantity_mismatches=0 equivalent=true
+Run artifacts: /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170428_direct_tree_0hz_3
+Wrote /Users/varunbussa/varun/classes/Senior/peng/final_project/results/sweep_20261206-170428_summary.csv
+=== STEP1 DONE 1796598271

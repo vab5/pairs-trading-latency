@@ -1,0 +1,4 @@
+config_client,Rolling window + signal logic,Metrics CSV (format + write),Market parsing,send() for orders,Clock reads,Blocked in recv() (waiting)
+Original config: baseline client,38.5,33.8,7.3,1.0,0.9,16.9
+Default config: baseline client,46.8,31.1,8.2,2.1,1.0,9.3
+Default config: optimized client (opts 1+2),0.2,29.0,7.4,0.7,0.4,61.2

@@ -1,0 +1,3 @@
+baseline_exchange listening on 7421 -> 127.0.0.1:7420 delay_us=1000 jitter_us=0
+CONNECTION baseline_exchange id=0 delay_us=1000 jitter_us=0 chunks=1637 bytes=296404 lateness_us_mean=191.474 lateness_us_p50=196.708 lateness_us_p99=238.334 lateness_us_max=1176.67
+TOTAL baseline_exchange delay_us=1000 jitter_us=0 chunks=1637 bytes=296404 lateness_us_mean=191.474 lateness_us_p50=196.708 lateness_us_p99=238.334 lateness_us_max=1176.67

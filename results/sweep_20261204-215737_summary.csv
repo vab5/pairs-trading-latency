@@ -1,0 +1,5 @@
+run_id,network_mode,delay_ms,jitter_ms,rate_hz,client,mode,events,signals,filled_orders,events_per_second,queue_ms_p50,queue_ms_p95,queue_ms_p99,event_to_completion_ms_p50,event_to_completion_ms_p95,event_to_completion_ms_p99,event_to_fill_ms_p50,event_to_fill_ms_p95,event_to_fill_ms_p99
+sweep_20261204-215737_direct_0hz_1,direct,0,0,0,baseline,baseline,128,3,6,117688,0.410875,0.723625,0.72625,0.411042,0.723667,0.726292,0.528458,0.715917,0.715917
+sweep_20261204-215737_direct_0hz_1,direct,0,0,0,optimized,optimized,128,3,6,119612,0.404542,0.706208,0.716667,0.404666,0.70625,0.716709,0.515916,0.699833,0.699833
+sweep_20261204-215737_direct_1000hz_1,direct,0,0,1000,baseline,baseline,128,3,6,998.116,0.05725,0.079708,0.118917,0.057334,0.094708,0.325542,0.324583,0.341667,0.341667
+sweep_20261204-215737_direct_1000hz_1,direct,0,0,1000,optimized,optimized,128,3,6,998.318,0.055875,0.082083,0.106625,0.055959,0.091291,0.312083,0.310875,0.332083,0.332083
